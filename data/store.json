@@ -1,0 +1,17 @@
+{
+  "apps": [
+    {
+      "id": "zycut",
+      "name": "Zycut",
+      "logo": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/media-generation-clipora-ai-logo-v2-0-4017d3b0-7d61-4a80-811b-91847961ad15.webp",
+      "banner": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/media-generation-clipora-ai-logo-v2-0-4017d3b0-7d61-4a80-811b-91847961ad15.webp"
+    },
+    {
+      "id": "dfar-strike",
+      "name": "DFAR Strike",
+      "logo": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/media-generation-dfar-strike-3d-logo-v2-0-94ee3b95-25e7-4c31-acc3-a9d9d0fd1f6e.webp",
+      "banner": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/media-generation-dfar-strike-3d-logo-v2-0-94ee3b95-25e7-4c31-acc3-a9d9d0fd1f6e.webp"
+    }
+  ],
+  "notices": []
+}
