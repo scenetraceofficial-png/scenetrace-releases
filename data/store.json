@@ -1,6 +1,15 @@
 {
   "apps": [
     {
+      "id": "scenetrace",
+      "name": "SceneTrace",
+      "screenshots": [
+        { "id": "sc-1", "title": "Trace any scene instantly", "subtitle": "Home dashboard with active AI engine", "imageUrl": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/image-4b63da93.png" },
+        { "id": "sc-2", "title": "AI analyzing your scene", "subtitle": "Detecting movie, scene and timestamp", "imageUrl": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/image-81fa0eb3.png" },
+        { "id": "sc-3", "title": "History & saved traces", "subtitle": "Revisit your identified scenes anytime", "imageUrl": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/image-3e5e63c2.png" }
+      ]
+    },
+    {
       "id": "zycut",
       "name": "Zycut",
       "logo": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/media-generation-clipora-ai-logo-v2-0-4017d3b0-7d61-4a80-811b-91847961ad15.webp",
