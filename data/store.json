@@ -1,7 +1,7 @@
 {
   "apps": [
     {
-      "id": "scenetrace",
+      "id": "store-scenetrace",
       "name": "SceneTrace",
       "screenshots": [
         { "id": "sc-1", "title": "Trace any scene instantly", "subtitle": "Home dashboard with active AI engine", "imageUrl": "https://raw.githubusercontent.com/scenetraceofficial-png/scenetrace-releases/main/assets/image-4b63da93.png" },
